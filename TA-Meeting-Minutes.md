@@ -1,1 +1,1 @@
-[Feb 22](https://docs.google.com/document/d/1Qdu6KaByXelnb0qO3JQQro4o-r2AbiUpLV76N5NryI8/edit?usp=sharing}
+[Feb 22](https://docs.google.com/document/d/1Qdu6KaByXelnb0qO3JQQro4o-r2AbiUpLV76N5NryI8/edit?usp=sharing)
