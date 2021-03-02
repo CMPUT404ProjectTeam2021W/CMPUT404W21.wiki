@@ -1,10 +1,14 @@
+# UI 
+
+UI Mockups (Adobe XD)
+
 ### Landing Page:
 
-### Desktop version
+- Desktop version
 
 ![image](https://user-images.githubusercontent.com/42990726/109585181-3a93b400-7ac0-11eb-8cab-4cdbaa860b22.png)
 
-### Phone version 
+- Phone version 
 
 ![image](https://user-images.githubusercontent.com/42990726/109585528-eb9a4e80-7ac0-11eb-8970-1b4ceb7587a2.png)
 
