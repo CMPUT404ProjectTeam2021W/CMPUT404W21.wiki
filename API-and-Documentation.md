@@ -1,4 +1,8 @@
 # Hermes Api Documentation
+
+live version: [https://hermes-cmput404.herokuapp.com/](https://hermes-cmput404.herokuapp.com/)
+
+
 ### Request Headers
     - Local Request: {
         Authorization: CSRF Token,
