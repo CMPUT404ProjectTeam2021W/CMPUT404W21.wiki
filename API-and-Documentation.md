@@ -10,15 +10,16 @@
         X-Request-User: <Full URL id of the author making the request>
     }
     
-### **Author Profile API**
+
+## Author
  
-- gets all authors on the server
+### All Authors
+
+- GET: all authors on the server
 
 ```
 GET api/authors/
 ```
-
-#### Author Object format
 
 ```
 HTTP 200 OK
@@ -52,7 +53,8 @@ Vary: Accept
 
 ```
 
-- Get a single author by their id
+### Single Author
+- GET: a single author by their id
 
 ```
 GET /api/author/{AUTHOR_ID}/
@@ -72,10 +74,17 @@ Vary: Accept
     "github": ""
 }
 ```
-### Post Object format
 
-- GET method retrieves all posts
-- POST method creates a post
+
+ ***
+
+
+
+## Post 
+
+### All posts
+- GET: retrieves all posts
+- POST: creates a post
 
 ```
 GET /api/posts/
@@ -145,6 +154,7 @@ Vary: Accept
 }
 ```
 
+### Single Post
 - GET: retrieve a single post by an author
 - PUT: update the post if requesting author is the original post creator
 
@@ -178,5 +188,6 @@ Vary: Accept
         "categories": "text/plain"
     }
 }
+
 
 ```
