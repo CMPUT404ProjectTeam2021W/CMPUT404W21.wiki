@@ -238,6 +238,7 @@ DELETE /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 ```
 GET /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 ```
+```
 HTTP 200 OK
 Allow: GET, PUT, HEAD, OPTIONS
 Content-Type: application/json
@@ -262,3 +263,4 @@ Vary: Accept
         }
     ]
 }
+```
