@@ -196,7 +196,7 @@ Vary: Accept
 
 ```
 
-### Friends
+## Friends
 - GET: get friends of the author
 
 ```
@@ -224,7 +224,7 @@ Vary: Accept
 
 ```
 
-### Followers
+## Followers
 - GET: get a list of authors who are their followers
 
 ```
