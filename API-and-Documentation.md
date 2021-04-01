@@ -1,0 +1,181 @@
+# Hermes Api Documentation
+### Request Headers
+    - Local Request: {
+        Authorization: CSRF Token,
+        X-server: where is it coming from.
+    }
+    - Remote Request: {
+        Authorization: Basic <Base64 Encoded username:password>,
+        Origin: <Host from which the request originates>,
+        X-Request-User: <Full URL id of the author making the request>
+    }
+    
+### **Author Profile API**
+ 
+gets all authors on the server
+
+```
+GET api/authors/
+```
+
+#### Author Object format
+
+```
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "type": "author",
+        "id": "85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
+        "url": "http://hermes-cmput404.herokuapp.com/author/85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
+        "displayName": "team14",
+        "github": ""
+    },
+    {
+        "type": "author",
+        "id": "4a09a0f2-02f4-477f-a07e-663e13420eed",
+        "url": "http://hermes-cmput404.herokuapp.com/author/4a09a0f2-02f4-477f-a07e-663e13420eed",
+        "displayName": "oasis",
+        "github": ""
+    },
+    {
+        "type": "author",
+        "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
+        "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
+        "displayName": "admin",
+        "github": ""
+    }
+]
+
+```
+
+Get a single author by their id
+
+```
+GET /api/author/{AUTHOR_ID}/
+```
+
+```
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "type": "author",
+    "id": "85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
+    "url": "http://hermes-cmput404.herokuapp.com/author/85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
+    "displayName": "team14",
+    "github": ""
+}
+```
+### Post Object format
+GET method retrieves all posts
+POST method creates a post
+
+```
+GET /api/posts/
+```
+
+```
+HTTP 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "type": "post",
+    "items": [
+        {
+            "type": "post",
+            "id": "29964072-c7be-4f32-b5c2-ee8d1b0bc1dd",
+            "title": "hello",
+            "description": "we have created a post",
+            "author": {
+                "type": "author",
+                "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
+                "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
+                "displayName": "admin",
+                "github": ""
+            },
+            "published": "2021-04-01T15:32:57.285789Z",
+            "visibility": "public",
+            "unlisted": false,
+            "categories": "text/plain"
+        },
+        {
+            "type": "post",
+            "id": "1509142c-abd9-4abe-89dc-6f81856d2ad9",
+            "title": "new unlisted post",
+            "description": "this should be unlisted too",
+            "author": {
+                "type": "author",
+                "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
+                "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
+                "displayName": "admin",
+                "github": ""
+            },
+            "published": "2021-04-01T15:33:35.734894Z",
+            "visibility": "public",
+            "unlisted": true,
+            "categories": "text/plain"
+        },
+        {
+            "type": "post",
+            "id": "482c5299-04cc-4806-a632-9ea2c098c3b1",
+            "title": "dnsk",
+            "description": "changed",
+            "author": {
+                "type": "author",
+                "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
+                "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
+                "displayName": "admin",
+                "github": ""
+            },
+            "published": "2021-04-01T15:33:47.800464Z",
+            "visibility": "public",
+            "unlisted": false,
+            "categories": "text/plain"
+        }
+    ]
+}
+```
+
+GET: retrieve a single post by an author
+PUT: update the post if requesting author is the original post creator
+
+```
+GET /api/author/{AUTHOR_ID}/posts/{POST_ID}/
+``` 
+
+```
+HTTP 200 OK
+Allow: GET, PUT, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "type": "post",
+    "items": {
+        "type": "post",
+        "id": "1509142c-abd9-4abe-89dc-6f81856d2ad9",
+        "title": "new unlisted post",
+        "description": "this should be unlisted too",
+        "author": {
+            "type": "author",
+            "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
+            "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
+            "displayName": "admin",
+            "github": ""
+        },
+        "published": "2021-04-01T15:33:35.734894Z",
+        "visibility": "public",
+        "unlisted": true,
+        "categories": "text/plain"
+    }
+}
+
+```
