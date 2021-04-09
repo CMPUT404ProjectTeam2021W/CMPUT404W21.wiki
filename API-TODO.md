@@ -1,3 +1,6 @@
+# Documentation from project instructions:
+[project.org documentation](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org#objects)
+
 # Author:
 POST: update profile
 
