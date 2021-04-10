@@ -52,3 +52,11 @@ POST: send a post to the author
 DELETE: clear the inbox
 
 - paginated
+
+# Paginated details:
+If something is paginated it has query options:
+
+   - page - how many pages of objects have been delivered
+   - size - how big is a page
+   - Page 4 of objects http://service/posts/{post_id}/comments?page=4
+   - Page 4 of objects but 40 per page http://service/posts/{post_id}/comments?page=4&size=40
