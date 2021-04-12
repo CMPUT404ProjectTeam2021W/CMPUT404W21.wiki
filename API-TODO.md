@@ -20,9 +20,6 @@ DELETE remove the post
 GET get recent posts of author (paginated)
 POST create a new post but generate a post_id
 
-# Comments:
-- paginated
-
 
 # Likes:
 ### URL: ://service/author/{author_id}/inbox/
