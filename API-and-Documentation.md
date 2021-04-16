@@ -371,6 +371,48 @@ Vary: Accept
 }
 
 ```
+## Likes
+- POST: send a like object to {author_id}
+```
+POST /author/{author_id}/inbox/ 
+``` 
+- GET a list of likes from other authors on author_id’s post post_id
+``` 
+GET /author/{author_id}/post/{post_id}/likes/
+``` 
+{
+    "type": "likes",
+    "items": [
+        {
+            "summary": "test2 Likes your post",
+            "type": "Like",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+                "displayName": "test2",
+                "github": ""
+            },
+            "object": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41/posts/1f3b39fa-b00e-41c3-a34a-548e2aa36e06"
+        },
+        {
+            "summary": "test3 Likes your post",
+            "type": "Like",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "displayName": "test3",
+                "github": ""
+            },
+            "object": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c/posts/1f3b39fa-b00e-41c3-a34a-548e2aa36e06"
+        }
+    ]
+}
+
+``` 
 ## Inbox
 - GET: if authenticated get a list of posts sent to {AUTHOR_ID}
 ```
