@@ -141,6 +141,16 @@ or
 GET /posts/
 ```
 
+- Categories: 
+    - text/plain 
+        - plain text
+    - image/png
+        - base64 encoded png
+    - image/jpeg
+        - base64 encoded jpeg
+    - text/markdown
+        - markdown formatted text
+
 ```
 HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
