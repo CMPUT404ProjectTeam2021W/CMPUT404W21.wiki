@@ -185,6 +185,35 @@ Vary: Accept
 
 
 ```
+### Post Likes
+- GET: List of likes for post
+```
+GET /api/author/{author_id}/posts/{post_id}/likes/
+or
+GET /author/{author_id}/posts/{post_id}/likes/
+```
+```
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "summary": "vinenLikes your post",
+        "type": "Like",
+        "author": {
+            "type": "author",
+            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "displayName": "vinen",
+            "github": ""
+        },
+        "object": "f6933fc2-46b4-438b-86ae-da89e9deb402"
+    }
+]
+
+```
 
 ## followers
 - GET: get followers of the author
