@@ -298,79 +298,6 @@ DELETE /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 or
 DELETE /author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 ```
-# BELOW NEEDS TO BE UPDATED, UNSURE IF THE SAME
-```
-HTTP 200 OK
-Allow: GET, PUT, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-{
-    "type": "followers",      
-    "items":[
-        {
-            "type":"author",
-            "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-            "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-            "displayName":"Greg Johnson",
-            "github": "http://github.com/gjohnson"
-        },
-        {
-            "type":"author",
-            "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-            "displayName":"Lara Croft",
-            "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-            "github": "http://github.com/laracroft"
-        }
-    ]
-}
-```
-
-## Comments
-- GET: get comments of the post
-    - ?size=# to adjust page size
-    - ?page=# to set page
-    - size 10 default page size
-```
-GET /api/author/{author_id}/posts/{post_id}/comments 
-or
-GET /author/{author_id}/posts/{post_id}/comments 
-``` 
-- POST: if you post an object of “type”:”comment”, it will add your comment to the post
-``` 
-POST /api/author/{author_id}/posts/{post_id}/comments 
-or 
-POST /author/{author_id}/posts/{post_id}/comments 
-```
-```
-HTTP 200 OK
-Allow: GET, POST, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-{
-    "count": 1,
-    "next": "",
-    "previous": "",
-    "comments": [
-        {
-            "type": "comment",
-            "author": {
-                "type": "author",
-                "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-                "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-                "displayName": "vinen",
-                "github": ""
-            },
-            "comment": "sfwefwefwef",
-            "contentType": "text/markdown",
-            "published": "2021-04-16T02:31:21.264254Z",
-            "id": "144b1b10-75d3-42f2-86e2-e156ed372222"
-        }
-    ]
-}
-
-```
 ## Likes
 - POST: send a like object to {author_id}
 ```
@@ -413,7 +340,7 @@ GET /author/{author_id}/post/{post_id}/likes/
     ]
 }
 ``` 
-# Liked
+## Liked
 - GET list what public things author_id liked.
 ``` 
 GET /author/{author_id}/liked
@@ -565,3 +492,76 @@ Vary: Accept
     ]
 }
 ``` 
+# BELOW NEEDS TO BE UPDATED, UNSURE IF THE SAME
+```
+HTTP 200 OK
+Allow: GET, PUT, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "type": "followers",      
+    "items":[
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+            "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
+            "displayName":"Greg Johnson",
+            "github": "http://github.com/gjohnson"
+        },
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            "displayName":"Lara Croft",
+            "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            "github": "http://github.com/laracroft"
+        }
+    ]
+}
+```
+
+## Comments
+- GET: get comments of the post
+    - ?size=# to adjust page size
+    - ?page=# to set page
+    - size 10 default page size
+```
+GET /api/author/{author_id}/posts/{post_id}/comments 
+or
+GET /author/{author_id}/posts/{post_id}/comments 
+``` 
+- POST: if you post an object of “type”:”comment”, it will add your comment to the post
+``` 
+POST /api/author/{author_id}/posts/{post_id}/comments 
+or 
+POST /author/{author_id}/posts/{post_id}/comments 
+```
+```
+HTTP 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "count": 1,
+    "next": "",
+    "previous": "",
+    "comments": [
+        {
+            "type": "comment",
+            "author": {
+                "type": "author",
+                "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+                "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+                "displayName": "vinen",
+                "github": ""
+            },
+            "comment": "sfwefwefwef",
+            "contentType": "text/markdown",
+            "published": "2021-04-16T02:31:21.264254Z",
+            "id": "144b1b10-75d3-42f2-86e2-e156ed372222"
+        }
+    ]
+}
+
+```
