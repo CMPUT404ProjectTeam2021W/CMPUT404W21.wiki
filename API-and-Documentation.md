@@ -76,7 +76,46 @@ Vary: Accept
 }
 
 ```
+### Author Likes
+- GET get list of authors likes
+```
+GET /api/author/{author_id}/liked
+or
+GET /author/{author_id}/liked
+```
+```
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
 
+[
+    {
+        "summary": "vinenLikes your post",
+        "type": "Like",
+        "author": {
+            "type": "author",
+            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "displayName": "vinen",
+            "github": ""
+        },
+        "object": "f6933fc2-46b4-438b-86ae-da89e9deb402"
+    },
+    {
+        "summary": "vinenLikes your post",
+        "type": "Like",
+        "author": {
+            "type": "author",
+            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "displayName": "vinen",
+            "github": ""
+        },
+        "object": "d809b92b-7f71-4e6f-bc50-4f2cf3ca8fd7"
+    }
+]
+```
 
  ***
 
@@ -244,7 +283,7 @@ Vary: Accept
 }
 
 ```
-## followers - extended
+## Followers - Extended
 
 - GET: checks if the foreign author is following
 
@@ -332,4 +371,10 @@ Vary: Accept
 }
 
 ```
-## 
+## inbox
+- POST: send something to inbox
+```
+POST /api/author/{author_id}/inbox
+or
+POST /author/{author_id}/inbox
+```
