@@ -413,6 +413,62 @@ GET /author/{author_id}/post/{post_id}/likes/
     ]
 }
 ``` 
+# Liked
+- GET list what public things author_id liked.
+``` 
+GET /author/{author_id}/liked
+``` 
+``` 
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "type": "liked",
+    "items": [
+        {
+            "summary": "test3 Likes your post",
+            "type": "Like",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "displayName": "test3",
+                "github": ""
+            },
+            "object": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c/posts/1f3b39fa-b00e-41c3-a34a-548e2aa36e06"
+        },
+        {
+            "summary": "test3 Likes your post",
+            "type": "Like",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "displayName": "test3",
+                "github": ""
+            },
+            "object": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c/posts/6f3109c2-d51d-4677-960f-3cf69d46f5d8"
+        },
+        {
+            "summary": "test3 Likes your post",
+            "type": "Like",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "displayName": "test3",
+                "github": ""
+            },
+            "object": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c/posts/71de67bb-735a-4c23-b9a8-649aea6f0b12"
+        }
+    ]
+}
+``` 
 ## Inbox
 - GET: if authenticated get a list of posts sent to {AUTHOR_ID}
 ```
