@@ -96,6 +96,9 @@ Vary: Accept
 
 ```
 ## Friend Request
+- This allows someone to follow you, so you can send them your posts.
+- Sent to inbox
+- Example format:
 ```
 {
     "type": "Follow",      
