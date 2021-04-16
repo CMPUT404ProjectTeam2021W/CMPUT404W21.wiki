@@ -127,7 +127,7 @@ Vary: Accept
 - GET: retrieves all posts
     - ?size=# to adjust page size
     - ?page=# to set page
-    - size 40 default page size
+    - size 10 default page size
 - POST: creates a post
 
 ```
@@ -330,7 +330,7 @@ Vary: Accept
 - GET: get comments of the post
     - ?size=# to adjust page size
     - ?page=# to set page
-    - size 40 default page size
+    - size 10 default page size
 ```
 GET /api/author/{author_id}/posts/{post_id}/comments 
 or
