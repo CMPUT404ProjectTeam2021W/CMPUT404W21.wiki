@@ -23,6 +23,8 @@ live version: [https://hermes-cmput404.herokuapp.com/](https://hermes-cmput404.h
 
 ```
 GET api/authors/
+or
+GET /authors/
 ```
 
 ```
@@ -62,6 +64,8 @@ Vary: Accept
 
 ```
 GET /api/author/{AUTHOR_ID}/
+or
+GET /author/{AUTHOR_ID}/
 ```
 
 ```
@@ -72,11 +76,12 @@ Vary: Accept
 
 {
     "type": "author",
-    "id": "85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
-    "url": "http://hermes-cmput404.herokuapp.com/author/85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
-    "displayName": "team14",
+    "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+    "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+    "displayName": "vinen",
     "github": ""
 }
+
 ```
 
 
@@ -92,6 +97,8 @@ Vary: Accept
 
 ```
 GET /api/posts/
+or 
+GET /posts/
 ```
 
 ```
@@ -101,58 +108,43 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "type": "post",
-    "items": [
+    "count": 2,
+    "next": "http://127.0.0.1:8000/posts/?page=2",
+    "previous": "",
+    "posts": [
         {
             "type": "post",
-            "id": "29964072-c7be-4f32-b5c2-ee8d1b0bc1dd",
-            "title": "hello",
-            "description": "we have created a post",
+            "id": "c6476707-8dcf-4791-8471-fc75f3ce039c",
+            "title": "HELLO",
+            "description": "#hello\r\n##hello\r\n###hello\r\n####hello\r\n#####hello",
             "author": {
                 "type": "author",
-                "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
-                "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
-                "displayName": "admin",
+                "id": "096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
+                "url": "http://hermes-cmput404.herokuapp.com/author/096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
+                "displayName": "vinen",
                 "github": ""
             },
-            "published": "2021-04-01T15:32:57.285789Z",
+            "published": "2021-04-12T21:12:57.648096Z",
             "visibility": "public",
             "unlisted": false,
-            "categories": "text/plain"
+            "categories": "text/markdown"
         },
         {
             "type": "post",
-            "id": "1509142c-abd9-4abe-89dc-6f81856d2ad9",
-            "title": "new unlisted post",
-            "description": "this should be unlisted too",
+            "id": "980fa90e-84fb-4f61-a7aa-f3cd9e007dfa",
+            "title": null,
+            "description": "![](/media/markdown/upload/2021/04/12/8baff11e-4199-4df9-9bf5-eff48da2a4f3.png)\r\nMARIO IS A BEAUTIFUL MAN",
             "author": {
                 "type": "author",
-                "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
-                "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
-                "displayName": "admin",
+                "id": "096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
+                "url": "http://hermes-cmput404.herokuapp.com/author/096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
+                "displayName": "vinen",
                 "github": ""
             },
-            "published": "2021-04-01T15:33:35.734894Z",
-            "visibility": "public",
-            "unlisted": true,
-            "categories": "text/plain"
-        },
-        {
-            "type": "post",
-            "id": "482c5299-04cc-4806-a632-9ea2c098c3b1",
-            "title": "dnsk",
-            "description": "changed",
-            "author": {
-                "type": "author",
-                "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
-                "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
-                "displayName": "admin",
-                "github": ""
-            },
-            "published": "2021-04-01T15:33:47.800464Z",
+            "published": "2021-04-12T21:19:45.570159Z",
             "visibility": "public",
             "unlisted": false,
-            "categories": "text/plain"
+            "categories": "text/markdown"
         }
     ]
 }
@@ -164,6 +156,8 @@ Vary: Accept
 
 ```
 GET /api/author/{AUTHOR_ID}/posts/{POST_ID}/
+or
+GET /author/{AUTHOR_ID}/posts/{POST_ID}/
 ``` 
 
 ```
@@ -176,19 +170,19 @@ Vary: Accept
     "type": "post",
     "items": {
         "type": "post",
-        "id": "1509142c-abd9-4abe-89dc-6f81856d2ad9",
-        "title": "new unlisted post",
-        "description": "this should be unlisted too",
+        "id": "f6933fc2-46b4-438b-86ae-da89e9deb402",
+        "title": "hello",
+        "description": "asdklfjaiojefe",
         "author": {
             "type": "author",
-            "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
-            "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
-            "displayName": "admin",
+            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+            "displayName": "vinen",
             "github": ""
         },
-        "published": "2021-04-01T15:33:35.734894Z",
+        "published": "2021-04-16T01:58:51.197577Z",
         "visibility": "public",
-        "unlisted": true,
+        "unlisted": false,
         "categories": "text/plain"
     }
 }
@@ -196,27 +190,29 @@ Vary: Accept
 
 ```
 
-## Friends
-- GET: get friends of the author
+## followers
+- GET: get followers of the author
 
 ```
-GET /api/author/{author_id}/friends
+GET /api/author/{author_id}/followers
+or
+GET /author/{AUTHOR_ID}/followers
 ``` 
 
 ```
 HTTP 200 OK
-Allow: GET, PUT, HEAD, OPTIONS
+Allow: GET, HEAD, OPTIONS
 Content-Type: application/json
 Vary: Accept
 
 {
-    "type": "friends",
+    "type": "followers",
     "items": [
         {
             "type": "author",
-            "id": "4ff160d0-642a-4703-9cef-377d5c539348",
-            "url": "localhost:8000/author/4ff160d0-642a-4703-9cef-377d5c539348",
-            "displayName": "test2",
+            "id": "4e38f8a2-2cd2-45e9-b297-e1cd82198793",
+            "url": "http://hermes-cmput404.herokuapp.com/author/4e38f8a2-2cd2-45e9-b297-e1cd82198793",
+            "displayName": "bob",
             "github": ""
         }
     ]
