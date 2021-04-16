@@ -36,23 +36,16 @@ Vary: Accept
 [
     {
         "type": "author",
-        "id": "85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
-        "url": "http://hermes-cmput404.herokuapp.com/author/85eaa5db-a796-44c4-a050-a8f03b8f3b1c",
-        "displayName": "team14",
+        "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+        "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+        "displayName": "vinen",
         "github": ""
     },
     {
         "type": "author",
-        "id": "4a09a0f2-02f4-477f-a07e-663e13420eed",
-        "url": "http://hermes-cmput404.herokuapp.com/author/4a09a0f2-02f4-477f-a07e-663e13420eed",
-        "displayName": "oasis",
-        "github": ""
-    },
-    {
-        "type": "author",
-        "id": "f99e8799-b555-405f-9adb-8c22249c6d47",
-        "url": "http://hermes-cmput404.herokuapp.com/author/f99e8799-b555-405f-9adb-8c22249c6d47",
-        "displayName": "admin",
+        "id": "4e38f8a2-2cd2-45e9-b297-e1cd82198793",
+        "url": "http://hermes-cmput404.herokuapp.com/author/4e38f8a2-2cd2-45e9-b297-e1cd82198793",
+        "displayName": "bob",
         "github": ""
     }
 ]
@@ -93,6 +86,9 @@ Vary: Accept
 
 ### All posts
 - GET: retrieves all posts
+    - ?size=# to adjust page size
+    - ?page=# to set page
+    - size 40 default page size
 - POST: creates a post
 
 ```
@@ -219,21 +215,22 @@ Vary: Accept
 }
 
 ```
+## followers - extended
 
-## Followers
-- GET: get a list of authors who are their followers
+- GET: checks if the foreign author is following
 
 ```
-GET /api/author/{AUTHOR_ID}/followers
+GET /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
+or
+GET /author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 ``` 
 - DELETE: remove a follower
 ``` 
 DELETE /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
+or
+DELETE /author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 ```
-- GET: check if follower
-```
-GET /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
-```
+# THIS NEEDS TO BE UPDATED
 ```
 HTTP 200 OK
 Allow: GET, PUT, HEAD, OPTIONS
@@ -263,44 +260,47 @@ Vary: Accept
 
 ## Comments
 - GET: get comments of the post
-
+- ?size=# to adjust page size
+- ?page=# to set page
+- size 40 default page size
 ```
 GET /api/author/{author_id}/posts/{post_id}/comments 
+or
+GET /author/{author_id}/posts/{post_id}/comments 
 ``` 
 - POST: if you post an object of “type”:”comment”, it will add your comment to the post
 ``` 
 POST /api/author/{author_id}/posts/{post_id}/comments 
+or 
+POST /author/{author_id}/posts/{post_id}/comments 
 ```
 ```
 HTTP 200 OK
-Allow: GET, PUT, HEAD, OPTIONS
+Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
 Vary: Accept
+
 {
-    "type":"comments"
-    "items":[
+    "count": 1,
+    "next": "",
+    "previous": "",
+    "comments": [
         {
-            "type":"comment",
-	          "author":{
-                "type":"author",
-	              # ID of the Author (UUID)
-                "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-                # url to the authors information
-                "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-	              "host":"http://127.0.0.1:5454/",
-	              "displayName":"Greg Johnson",
-	              # HATEOS url for Github API
-	              "github": "http://github.com/gjohnson"
-            }
-            "comment":"Sick Olde English",
-            "contentType":"text/markdown",
-            # ISO 8601 TIMESTAMP
-            "published":"2015-03-09T13:07:04+00:00",
-            # ID of the Comment (UUID)
-            "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/de305d54-75b4-431b-adb2- 
-       eb6b9e546013/comments/f6255bb01c648fe967714d52a89e8e9c",
-       }
+            "type": "comment",
+            "author": {
+                "type": "author",
+                "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+                "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
+                "displayName": "vinen",
+                "github": ""
+            },
+            "comment": "sfwefwefwef",
+            "contentType": "text/markdown",
+            "published": "2021-04-16T02:31:21.264254Z",
+            "id": "144b1b10-75d3-42f2-86e2-e156ed372222"
+        }
     ]
 }
 
 ```
+## 
