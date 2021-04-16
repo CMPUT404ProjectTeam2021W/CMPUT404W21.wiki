@@ -371,10 +371,99 @@ Vary: Accept
 }
 
 ```
-## inbox
-- POST: send something to inbox
+## Inbox
+- GET: if authenticated get a list of posts sent to {AUTHOR_ID}
 ```
-POST /api/author/{author_id}/inbox
-or
-POST /author/{author_id}/inbox
+GET /author/{author_id}/inbox/ 
+``` 
+- POST: send a post to the author
+    - if the type is “follow” then add that follow is added to the author’s inbox to approve later
+    - if the type is “like” then add that like to the author’s inbox
 ```
+POST /author/{author_id}/inbox/ 
+``` 
+``` 
+HTTP 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "type": "inbox",
+    "author": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+    "items": [
+        {
+            "type": "post",
+            "id": "5420acab-20b2-4055-abe6-a644e0600947",
+            "title": "This is a friends only post.",
+            "description": "Friends only post.",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "displayName": "test1",
+                "github": ""
+            },
+            "published": "2021-04-16T03:15:55.273988Z",
+            "visibility": "friends",
+            "unlisted": false,
+            "categories": "text/plain"
+        },
+        {
+            "type": "post",
+            "id": "71de67bb-735a-4c23-b9a8-649aea6f0b12",
+            "title": "A test3 post",
+            "description": "Description is description.",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "displayName": "test3",
+                "github": ""
+            },
+            "published": "2021-04-16T02:16:59.991984Z",
+            "visibility": "public",
+            "unlisted": false,
+            "categories": "text/plain"
+        },
+        {
+            "type": "post",
+            "id": "6f3109c2-d51d-4677-960f-3cf69d46f5d8",
+            "title": "A test2 post",
+            "description": "Description is description",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+                "displayName": "test2",
+                "github": ""
+            },
+            "published": "2021-04-16T02:16:17.915623Z",
+            "visibility": "public",
+            "unlisted": false,
+            "categories": "text/plain"
+        },
+        {
+            "type": "post",
+            "id": "1f3b39fa-b00e-41c3-a34a-548e2aa36e06",
+            "title": "This is a post.",
+            "description": "This is description.",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "displayName": "test1",
+                "github": ""
+            },
+            "published": "2021-04-16T01:55:29.001988Z",
+            "visibility": "public",
+            "unlisted": false,
+            "categories": "text/plain"
+        }
+    ]
+}
+``` 
