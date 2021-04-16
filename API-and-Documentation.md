@@ -254,7 +254,7 @@ Vary: Accept
 
 ```
 
-## followers
+## Followers
 - GET: get followers of the author
 
 ```
@@ -298,7 +298,7 @@ DELETE /api/author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 or
 DELETE /author/{AUTHOR_ID}/followers/{FOREIGN_AUTHOR_ID}
 ```
-# THIS NEEDS TO BE UPDATED
+# BELOW NEEDS TO BE UPDATED, UNSURE IF THE SAME
 ```
 HTTP 200 OK
 Allow: GET, PUT, HEAD, OPTIONS
