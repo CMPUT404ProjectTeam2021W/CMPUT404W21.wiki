@@ -260,9 +260,9 @@ Vary: Accept
 
 ## Comments
 - GET: get comments of the post
-- ?size=# to adjust page size
-- ?page=# to set page
-- size 40 default page size
+    - ?size=# to adjust page size
+    - ?page=# to set page
+    - size 40 default page size
 ```
 GET /api/author/{author_id}/posts/{post_id}/comments 
 or
