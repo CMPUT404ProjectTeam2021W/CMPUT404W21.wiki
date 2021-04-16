@@ -499,33 +499,6 @@ Vary: Accept
     ]
 }
 ``` 
-# BELOW NEEDS TO BE UPDATED, UNSURE IF THE SAME
-```
-HTTP 200 OK
-Allow: GET, PUT, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-{
-    "type": "followers",      
-    "items":[
-        {
-            "type":"author",
-            "id":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-            "url":"http://127.0.0.1:5454/author/1d698d25ff008f7538453c120f581471",
-            "displayName":"Greg Johnson",
-            "github": "http://github.com/gjohnson"
-        },
-        {
-            "type":"author",
-            "id":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-            "displayName":"Lara Croft",
-            "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
-            "github": "http://github.com/laracroft"
-        }
-    ]
-}
-```
 
 ## Comments
 - GET: get comments of the post
