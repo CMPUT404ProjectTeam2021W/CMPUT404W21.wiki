@@ -413,7 +413,6 @@ GET /author/{author_id}/post/{post_id}/likes/
     ]
 }
 ``` 
-``` 
 ## Inbox
 - GET: if authenticated get a list of posts sent to {AUTHOR_ID}
 ```
