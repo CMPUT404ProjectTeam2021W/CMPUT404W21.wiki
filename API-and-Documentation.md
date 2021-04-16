@@ -122,43 +122,81 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "count": 2,
-    "next": "http://127.0.0.1:8000/posts/?page=2",
+    "count": 4,
+    "next": "",
     "previous": "",
     "posts": [
         {
             "type": "post",
-            "id": "c6476707-8dcf-4791-8471-fc75f3ce039c",
-            "title": "HELLO",
-            "description": "#hello\r\n##hello\r\n###hello\r\n####hello\r\n#####hello",
+            "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb/posts/1f3b39fa-b00e-41c3-a34a-548e2aa36e06",
+            "title": "This is a post.",
+            "description": "This is description.",
             "author": {
                 "type": "author",
-                "id": "096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
-                "url": "http://hermes-cmput404.herokuapp.com/author/096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
-                "displayName": "vinen",
+                "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "displayName": "test1",
                 "github": ""
             },
-            "published": "2021-04-12T21:12:57.648096Z",
+            "published": "2021-04-16T01:55:29.001988Z",
             "visibility": "public",
             "unlisted": false,
-            "categories": "text/markdown"
+            "categories": "text/plain"
         },
         {
             "type": "post",
-            "id": "980fa90e-84fb-4f61-a7aa-f3cd9e007dfa",
-            "title": null,
-            "description": "![](/media/markdown/upload/2021/04/12/8baff11e-4199-4df9-9bf5-eff48da2a4f3.png)\r\nMARIO IS A BEAUTIFUL MAN",
+            "id": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41/posts/6f3109c2-d51d-4677-960f-3cf69d46f5d8",
+            "title": "A test2 post",
+            "description": "Description is description",
             "author": {
                 "type": "author",
-                "id": "096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
-                "url": "http://hermes-cmput404.herokuapp.com/author/096938a4-da8a-4d9a-ab41-6ced23b6dd5e",
-                "displayName": "vinen",
+                "id": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+                "displayName": "test2",
                 "github": ""
             },
-            "published": "2021-04-12T21:19:45.570159Z",
+            "published": "2021-04-16T02:16:17.915623Z",
             "visibility": "public",
             "unlisted": false,
-            "categories": "text/markdown"
+            "categories": "text/plain"
+        },
+        {
+            "type": "post",
+            "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c/posts/71de67bb-735a-4c23-b9a8-649aea6f0b12",
+            "title": "A test3 post",
+            "description": "Description is description.",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+                "displayName": "test3",
+                "github": ""
+            },
+            "published": "2021-04-16T02:16:59.991984Z",
+            "visibility": "public",
+            "unlisted": false,
+            "categories": "text/plain"
+        },
+        {
+            "type": "post",
+            "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb/posts/5420acab-20b2-4055-abe6-a644e0600947",
+            "title": "This is a friends only post.",
+            "description": "Friends only post.",
+            "author": {
+                "type": "author",
+                "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "host": "http://hermes-cmput404.herokuapp.com/",
+                "url": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+                "displayName": "test1",
+                "github": ""
+            },
+            "published": "2021-04-16T03:15:55.273988Z",
+            "visibility": "friends",
+            "unlisted": false,
+            "categories": "text/plain"
         }
     ]
 }
@@ -175,33 +213,27 @@ GET /author/{AUTHOR_ID}/posts/{POST_ID}/
 ``` 
 
 ```
-HTTP 200 OK
-Allow: GET, PUT, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
 {
     "type": "post",
     "items": {
         "type": "post",
-        "id": "f6933fc2-46b4-438b-86ae-da89e9deb402",
-        "title": "hello",
-        "description": "asdklfjaiojefe",
+        "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb/posts/1f3b39fa-b00e-41c3-a34a-548e2aa36e06",
+        "title": "This is a post.",
+        "description": "This is description.",
         "author": {
             "type": "author",
-            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "displayName": "vinen",
+            "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+            "host": "http://hermes-cmput404.herokuapp.com/",
+            "url": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+            "displayName": "test1",
             "github": ""
         },
-        "published": "2021-04-16T01:58:51.197577Z",
+        "published": "2021-04-16T01:55:29.001988Z",
         "visibility": "public",
         "unlisted": false,
         "categories": "text/plain"
     }
 }
-
-
 ```
 ## Followers
 - GET: get followers of the author
