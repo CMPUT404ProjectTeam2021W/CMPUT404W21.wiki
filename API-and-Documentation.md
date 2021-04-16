@@ -36,16 +36,34 @@ Vary: Accept
 [
     {
         "type": "author",
-        "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-        "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-        "displayName": "vinen",
+        "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+        "host": "http://hermes-cmput404.herokuapp.com/",
+        "url": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+        "displayName": "test1",
         "github": ""
     },
     {
         "type": "author",
-        "id": "4e38f8a2-2cd2-45e9-b297-e1cd82198793",
-        "url": "http://hermes-cmput404.herokuapp.com/author/4e38f8a2-2cd2-45e9-b297-e1cd82198793",
-        "displayName": "bob",
+        "id": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+        "host": "http://hermes-cmput404.herokuapp.com/",
+        "url": "http://hermes-cmput404.herokuapp.com/author/b63da995-bdaf-428e-84de-28a7b96b2a41",
+        "displayName": "test2",
+        "github": ""
+    },
+    {
+        "type": "author",
+        "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+        "host": "http://hermes-cmput404.herokuapp.com/",
+        "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+        "displayName": "test3",
+        "github": ""
+    },
+    {
+        "type": "author",
+        "id": "http://hermes-cmput404.herokuapp.com/author/a2fd7de3-807c-4cb0-a415-46eff375ab2f",
+        "host": "http://hermes-cmput404.herokuapp.com/",
+        "url": "http://hermes-cmput404.herokuapp.com/author/a2fd7de3-807c-4cb0-a415-46eff375ab2f",
+        "displayName": "admin",
         "github": ""
     }
 ]
@@ -69,52 +87,13 @@ Vary: Accept
 
 {
     "type": "author",
-    "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-    "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-    "displayName": "vinen",
+    "id": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+    "host": "http://hermes-cmput404.herokuapp.com/",
+    "url": "http://hermes-cmput404.herokuapp.com/author/1e7e3969-1fa3-4f5a-b58c-03e411917ecb",
+    "displayName": "test1",
     "github": ""
 }
 
-```
-### Author Likes
-- GET get list of authors likes
-```
-GET /api/author/{author_id}/liked
-or
-GET /author/{author_id}/liked
-```
-```
-HTTP 200 OK
-Allow: GET, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-[
-    {
-        "summary": "vinenLikes your post",
-        "type": "Like",
-        "author": {
-            "type": "author",
-            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "displayName": "vinen",
-            "github": ""
-        },
-        "object": "f6933fc2-46b4-438b-86ae-da89e9deb402"
-    },
-    {
-        "summary": "vinenLikes your post",
-        "type": "Like",
-        "author": {
-            "type": "author",
-            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "displayName": "vinen",
-            "github": ""
-        },
-        "object": "d809b92b-7f71-4e6f-bc50-4f2cf3ca8fd7"
-    }
-]
 ```
 
  ***
@@ -224,36 +203,6 @@ Vary: Accept
 
 
 ```
-### Post Likes
-- GET: List of likes for post
-```
-GET /api/author/{author_id}/posts/{post_id}/likes/
-or
-GET /author/{author_id}/posts/{post_id}/likes/
-```
-```
-HTTP 200 OK
-Allow: GET, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-[
-    {
-        "summary": "vinenLikes your post",
-        "type": "Like",
-        "author": {
-            "type": "author",
-            "id": "2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "url": "http://hermes-cmput404.herokuapp.com/author/2b1f1774-c6a4-4a51-8ec3-ec6d75153b57",
-            "displayName": "vinen",
-            "github": ""
-        },
-        "object": "f6933fc2-46b4-438b-86ae-da89e9deb402"
-    }
-]
-
-```
-
 ## Followers
 - GET: get followers of the author
 
