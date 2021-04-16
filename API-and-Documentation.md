@@ -255,14 +255,14 @@ Vary: Accept
     "items": [
         {
             "type": "author",
-            "id": "4e38f8a2-2cd2-45e9-b297-e1cd82198793",
-            "url": "http://hermes-cmput404.herokuapp.com/author/4e38f8a2-2cd2-45e9-b297-e1cd82198793",
-            "displayName": "bob",
+            "id": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+            "host": "http://hermes-cmput404.herokuapp.com/",
+            "url": "http://hermes-cmput404.herokuapp.com/author/971d4516-a208-4f65-a528-8bed1c18729c",
+            "displayName": "test3",
             "github": ""
         }
     ]
 }
-
 ```
 ## Followers - Extended
 
